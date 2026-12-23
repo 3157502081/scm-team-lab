@@ -1,0 +1,7 @@
+# Ignore rules for scm-team-lab
+*.log
+.env
+.vscode/
+__pycache__/
+*.tmp
+.DS_Store
